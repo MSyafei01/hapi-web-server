@@ -1,0 +1,1 @@
+console.log("Gas kita belajar buat server menggunakan Hapi");
